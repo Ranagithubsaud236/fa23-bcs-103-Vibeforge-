@@ -1,0 +1,47 @@
+name: vibe_forge
+description: A new Flutter project.
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  video_player: ^2.8.0
+  path_provider: ^2.1.1
+  permission_handler: ^11.1.0
+  cupertino_icons: ^1.0.2
+  image_picker: ^1.0.5
+  url_launcher: ^6.2.2
+  open_filex: ^4.3.2
+  package_info_plus: ^8.3.0
+  just_audio: ^0.9.36
+  file_picker: ^9.2.3
+  ffmpeg_kit_flutter_new: ^1.6.1
+  on_audio_query: 2.9.0
+  google_fonts: ^6.2.1
+  lottie: ^3.1.0
+  firebase_core: ^2.18.0
+  firebase_auth: ^4.11.1
+  google_sign_in: ^6.1.5
+  cloud_firestore: ^4.12.0
+  page_transition: ^2.1.0
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/splash.mp4
+    - assets/placeholder_album_art.png
+    - assets/logo.png
+    - assets/still-life-wireless-cyberpunk-headphones.jpg
+    - assets/music_player.json
+    - assets/google.png
+    - assets/apple.png
+    - assets/facebook.png
